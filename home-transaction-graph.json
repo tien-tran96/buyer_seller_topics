@@ -1,0 +1,5160 @@
+{
+ "title": "Home transaction concept graph",
+ "note": "Merged from five books. Labels, glosses and relationships are original summaries written for this graph; no wording is taken from the books.",
+ "books": {
+  "glink": {
+   "title": "100 Questions Every First-Time Home Buyer Should Ask",
+   "author": "Ilyce R. Glink",
+   "side": "buy",
+   "lens": "consumer Q&A, broad",
+   "id": "glink"
+  },
+  "carver": {
+   "title": "The Super Simple Home Buyer's Handbook",
+   "author": "Timothy L. Carver & Clint T. Carver",
+   "side": "buy",
+   "lens": "short checklist",
+   "id": "carver"
+  },
+  "trench": {
+   "title": "First-Time Home Buyer: Avoiding Rookie Mistakes",
+   "author": "Scott Trench & Mindy Jensen",
+   "side": "buy",
+   "lens": "investor / wealth-building",
+   "id": "trench"
+  },
+  "jensen": {
+   "title": "How to Sell Your Home",
+   "author": "Mindy Jensen",
+   "side": "sell",
+   "lens": "investor-practitioner",
+   "id": "jensen"
+  },
+  "nolo": {
+   "title": "Selling Your House (Nolo's Essential Guide)",
+   "author": "Ilona Bray",
+   "side": "sell",
+   "lens": "legal / consumer-protection",
+   "id": "nolo"
+  }
+ },
+ "stages": [
+  {
+   "id": "decide",
+   "label": "Decide",
+   "desc": "Whether to transact at all, and why",
+   "num": 1
+  },
+  {
+   "id": "prepare",
+   "label": "Prepare",
+   "desc": "Buyer defines wants; seller fixes, clears, and stages",
+   "num": 2
+  },
+  {
+   "id": "represent",
+   "label": "Represent",
+   "desc": "Agents, brokers, attorneys — and who they work for",
+   "num": 3
+  },
+  {
+   "id": "finance",
+   "label": "Finance",
+   "desc": "Getting the loan",
+   "num": 4
+  },
+  {
+   "id": "price",
+   "label": "Price",
+   "desc": "What it's worth and what you can carry",
+   "num": 5
+  },
+  {
+   "id": "market",
+   "label": "Market",
+   "desc": "Listings, exposure, showings, search",
+   "num": 6
+  },
+  {
+   "id": "deal",
+   "label": "Deal",
+   "desc": "Offer, contract, contingencies",
+   "num": 7
+  },
+  {
+   "id": "diligence",
+   "label": "Diligence",
+   "desc": "Inspection and disclosure",
+   "num": 8
+  },
+  {
+   "id": "close",
+   "label": "Close",
+   "desc": "Escrow, title, transfer",
+   "num": 9
+  },
+  {
+   "id": "after",
+   "label": "After",
+   "desc": "Life after the transaction",
+   "num": 10
+  }
+ ],
+ "sides": {
+  "buy": "Concerns the buyer",
+  "sell": "Concerns the seller",
+  "both": "Same object, seen from both sides of the table"
+ },
+ "edge_types": {
+  "gates": "X must clear before Y can happen",
+  "determines": "X sets or changes the value of Y",
+  "is-a": "X is a kind or later form of Y",
+  "protects": "X reduces a risk in Y",
+  "cost-of": "X is money flowing into or out of Y",
+  "documents": "X is the paperwork that records Y",
+  "alternative": "X substitutes for or is in tension with Y",
+  "includes": "X is composed of Y",
+  "disputed": "The books actively disagree here — see the claim field"
+ },
+ "nodes": [
+  {
+   "id": "rent_buy",
+   "label": "Rent vs. buy",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "The threshold question; hinges on how long you stay",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "time_horizon",
+   "label": "Time horizon",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "Years until you'd sell — drives nearly everything",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "exit_strategy",
+   "label": "Exit strategy",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "Trench's frame: decide up front whether you'll live in it, rent it, or flip it",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "home_as_investment",
+   "label": "Is a home an investment?",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "Whether a primary residence builds wealth or just houses you",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "opportunity_cost",
+   "label": "Opportunity cost",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "What the down payment would have earned elsewhere",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "co_buying",
+   "label": "Buying with someone",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "Partner, friend, or family as co-owner",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "budget_vs_max",
+   "label": "Your budget vs. lender's max",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "What a lender approves is not what you should spend",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "house_poor",
+   "label": "House poor",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "Carver's term for sinking so much into the payment that nothing is left",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "credit_posture",
+   "label": "Credit standing",
+   "stage": "decide",
+   "side": "buy",
+   "gloss": "Your borrowing profile before you apply for anything",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "why_sell",
+   "label": "Your reason for selling",
+   "stage": "decide",
+   "side": "sell",
+   "gloss": "Jensen opens here: the why sets urgency, price, and flexibility",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "want_vs_need",
+   "label": "Want vs. need to sell",
+   "stage": "decide",
+   "side": "sell",
+   "gloss": "A forced sale and an optional one are different transactions",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "sale_date_target",
+   "label": "Targeting a sale date",
+   "stage": "decide",
+   "side": "sell",
+   "gloss": "Working backward from a date you must be out",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "selling_as_landlord",
+   "label": "Selling as a landlord",
+   "stage": "decide",
+   "side": "sell",
+   "gloss": "Tenants in place change showings, timing, and buyer pool",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "rent_instead",
+   "label": "Renting it out instead",
+   "stage": "decide",
+   "side": "sell",
+   "gloss": "The alternative to selling when the numbers don't work",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "two_mortgages",
+   "label": "Carrying two mortgages",
+   "stage": "decide",
+   "side": "sell",
+   "gloss": "Whether you can afford to buy before you sell",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "wish_list",
+   "label": "Wish list & reality check",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "Wants ranked against what the budget reaches",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "location",
+   "label": "Location",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "Neighborhood, commute, schools, resale",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "neighborhood_recon",
+   "label": "Neighborhood recon",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "Carver's advice: knock on doors and ask the neighbors",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "home_types",
+   "label": "Types of homes",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "The menu of ownership forms and building styles",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 4
+  },
+  {
+   "id": "condo",
+   "label": "Condominium",
+   "stage": "prepare",
+   "side": "both",
+   "gloss": "You own the unit and share the building",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 4
+  },
+  {
+   "id": "coop",
+   "label": "Co-op",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "You own shares in a corporation, not real property",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "townhouse",
+   "label": "Townhouse",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "Attached, usually fee-simple, often with an association",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "new_construction",
+   "label": "New construction",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "Buying from a builder rather than an owner",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "renovation",
+   "label": "Fixer-upper",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "Buying below standard and spending to improve",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 1
+  },
+  {
+   "id": "house_hacking",
+   "label": "House hacking",
+   "stage": "prepare",
+   "side": "buy",
+   "gloss": "Trench's core play: buy a multi-unit, live in one, rent the rest",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "presale_repairs",
+   "label": "Pre-sale repairs",
+   "stage": "prepare",
+   "side": "sell",
+   "gloss": "Fixing what a buyer would flag before they see it",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 4
+  },
+  {
+   "id": "fix_or_not",
+   "label": "To fix or not to fix",
+   "stage": "prepare",
+   "side": "sell",
+   "gloss": "Nolo's judgment call on which repairs actually pay back",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "as_is",
+   "label": "Selling as-is",
+   "stage": "prepare",
+   "side": "sell",
+   "gloss": "Skipping repairs and pricing for it",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "remodel_roi",
+   "label": "Remodel return on investment",
+   "stage": "prepare",
+   "side": "sell",
+   "gloss": "Which improvements recover their cost at sale",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "declutter",
+   "label": "Declutter & depersonalize",
+   "stage": "prepare",
+   "side": "sell",
+   "gloss": "Emptying the house of you so a buyer can imagine themselves",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "staging",
+   "label": "Staging",
+   "stage": "prepare",
+   "side": "sell",
+   "gloss": "Furnishing and dressing rooms to sell rather than to live in",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "curb_appeal",
+   "label": "Curb appeal",
+   "stage": "prepare",
+   "side": "sell",
+   "gloss": "The exterior impression that sets expectations before entry",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "best_features",
+   "label": "Your house's best features",
+   "stage": "prepare",
+   "side": "sell",
+   "gloss": "Identifying what you're actually selling",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "agency",
+   "label": "Agent, broker, Realtor",
+   "stage": "represent",
+   "side": "both",
+   "gloss": "Who is licensed as what, and who they answer to",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 4,
+   "degree": 4
+  },
+  {
+   "id": "buyers_broker",
+   "label": "Buyer's agent",
+   "stage": "represent",
+   "side": "buy",
+   "gloss": "Represents you; exclusive buyer agents represent only buyers",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 4
+  },
+  {
+   "id": "sellers_broker",
+   "label": "Listing agent",
+   "stage": "represent",
+   "side": "sell",
+   "gloss": "Represents the seller, even while showing you homes",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 4,
+   "degree": 3
+  },
+  {
+   "id": "dual_agency",
+   "label": "Dual agency",
+   "stage": "represent",
+   "side": "both",
+   "gloss": "One broker on both sides, with duties owed to each",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "fiduciary",
+   "label": "Fiduciary duty",
+   "stage": "represent",
+   "side": "both",
+   "gloss": "Loyalty, confidentiality, and disclosure owed to a client",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "commission",
+   "label": "Commission",
+   "stage": "represent",
+   "side": "both",
+   "gloss": "Paid from sale proceeds and split between brokerages",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 4,
+   "degree": 4
+  },
+  {
+   "id": "who_pays_commission",
+   "label": "Who really pays the commission",
+   "stage": "represent",
+   "side": "both",
+   "gloss": "Buyer books call the buyer's agent free; seller books show it coming out of the price",
+   "sources": [
+    "carver",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 3,
+   "degree": 4
+  },
+  {
+   "id": "agent_interview",
+   "label": "Interviewing agents",
+   "stage": "represent",
+   "side": "both",
+   "gloss": "Questions that separate a great agent from a passable one",
+   "sources": [
+    "jensen",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 1
+  },
+  {
+   "id": "exclusive_agreement",
+   "label": "Exclusive buyer-broker agreement",
+   "stage": "represent",
+   "side": "buy",
+   "gloss": "Locks you to one broker for a set period",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "listing_contract",
+   "label": "Exclusive listing contract",
+   "stage": "represent",
+   "side": "sell",
+   "gloss": "The agreement that puts your house in an agent's hands",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "flat_fee_broker",
+   "label": "Flat-fee broker",
+   "stage": "represent",
+   "side": "sell",
+   "gloss": "Paying a fixed fee for MLS access instead of a percentage",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "fsbo",
+   "label": "For sale by owner",
+   "stage": "represent",
+   "side": "both",
+   "gloss": "No listing broker on the seller's side",
+   "sources": [
+    "glink",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "attorney",
+   "label": "Real estate attorney",
+   "stage": "represent",
+   "side": "both",
+   "gloss": "Reviews documents and represents your legal interest",
+   "sources": [
+    "glink",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "tax_expert",
+   "label": "Tax advisor",
+   "stage": "represent",
+   "side": "sell",
+   "gloss": "Nolo recommends one before you sell, not after",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "fair_housing",
+   "label": "Fair Housing Act",
+   "stage": "represent",
+   "side": "sell",
+   "gloss": "What you and your agent may not consider or say",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "mortgage",
+   "label": "Mortgage",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "The loan secured by the property",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 12
+  },
+  {
+   "id": "credit_score",
+   "label": "Credit score",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "The number that prices your loan",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 5
+  },
+  {
+   "id": "credit_utilization",
+   "label": "Credit utilization",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Carver: keep card balances under 30% of the limit",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "lender",
+   "label": "Lender / mortgage banker",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Lends its own money and may sell the loan on",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "mortgage_broker",
+   "label": "Mortgage broker",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Shops your file to multiple lenders",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 1
+  },
+  {
+   "id": "lender_shopping",
+   "label": "Shop multiple lenders",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Carver says three quotes minimum; Trench builds a lender list",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "application",
+   "label": "Loan application",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "The formal file you submit",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "documentation",
+   "label": "Income documentation",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Returns, statements, proof of everything",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "preapproval",
+   "label": "Prequalify vs. preapproval",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "An estimate versus a lender's committed review",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 1
+  },
+  {
+   "id": "preapproval_letter",
+   "label": "Pre-approval letter",
+   "stage": "finance",
+   "side": "both",
+   "gloss": "The document sellers ask to see before taking you seriously",
+   "sources": [
+    "carver",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "underwriting",
+   "label": "Underwriting",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "The decision on whether your file passes",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 4
+  },
+  {
+   "id": "down_payment",
+   "label": "Down payment",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Cash in at purchase; liquidity traded against cost",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 9
+  },
+  {
+   "id": "twenty_percent_myth",
+   "label": "The 20% down question",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Whether to put 20% down to kill PMI or stay light for leverage",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "ltv",
+   "label": "Loan-to-value ratio",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Loan divided by value; the risk number lenders watch",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "retirement_funds",
+   "label": "401(k) for down payment",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Borrowing or withdrawing from retirement savings",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "gift_letter",
+   "label": "Gift letter",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Documenting that down payment cash was a gift",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "pmi",
+   "label": "Private mortgage insurance",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Insures the lender while your equity is thin",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 6
+  },
+  {
+   "id": "fixed_rate",
+   "label": "Fixed-rate mortgage",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Rate locked for the life of the loan",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "arm",
+   "label": "Adjustable-rate mortgage",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Rate tied to an index; cheaper now, riskier later",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "interest_rate",
+   "label": "Interest rate",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "The price of the money",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 6
+  },
+  {
+   "id": "points",
+   "label": "Points & buy-downs",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Cash up front to lower the rate",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "conventional_loan",
+   "label": "Conventional loan",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Not government-insured; typically 5% down or more",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "fha",
+   "label": "FHA loan",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Government-insured, 3.5% down, with its own mortgage insurance",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 4
+  },
+  {
+   "id": "va",
+   "label": "VA loan",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "For eligible veterans; can reach zero down",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "usda_loan",
+   "label": "USDA rural loan",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Up to 100% financing in qualifying rural areas",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "interest_only",
+   "label": "Interest-only loan",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "No principal reduction during the interest-only period",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "seller_financing",
+   "label": "Seller financing & rent-to-own",
+   "stage": "finance",
+   "side": "both",
+   "gloss": "The seller, not a bank, extends the credit",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "piti",
+   "label": "PITI",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Principal, interest, taxes, insurance — the real payment",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "amortization",
+   "label": "Amortization",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "How each payment splits between interest and principal",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "lender_fees",
+   "label": "Lender fees",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Origination and the rest of the lender's charges",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "junk_fees",
+   "label": "Junk fees",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Padding on the fee sheet worth challenging",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "apr",
+   "label": "APR",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Rate plus costs, expressed as one comparable number",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "til",
+   "label": "Truth in Lending",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "The disclosure regime behind APR",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "gfe",
+   "label": "Good-faith estimate",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "The pre-2015 cost estimate, since replaced by the Loan Estimate",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "respa_trid",
+   "label": "RESPA & TRID",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Federal rules governing settlement disclosure",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "closing_disclosure",
+   "label": "Closing Disclosure",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "The standardized final statement of terms and costs",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "tax_escrow",
+   "label": "Tax & insurance escrow",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Lender collects monthly and pays the bills for you",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "predatory",
+   "label": "Predatory lending",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Terms designed to strip equity from weak borrowers",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "rejection",
+   "label": "Loan rejection",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Being declined, and what to repair",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "avoid_big_purchases",
+   "label": "No big purchases before closing",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Lenders re-pull credit right before closing",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "job_change",
+   "label": "Don't change jobs mid-purchase",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "New employment can unwind an approved file",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "heloc",
+   "label": "HELOC / home equity",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Borrowing against equity once you own",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "down_payment_assistance",
+   "label": "Down payment assistance",
+   "stage": "finance",
+   "side": "buy",
+   "gloss": "Grants and second-lien programs for buyers who qualify",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "affordability",
+   "label": "Affordability",
+   "stage": "price",
+   "side": "buy",
+   "gloss": "What your life, not just your income, can carry",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "ownership_costs",
+   "label": "Cost to own & maintain",
+   "stage": "price",
+   "side": "buy",
+   "gloss": "The recurring bill after the mortgage payment",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 7
+  },
+  {
+   "id": "property_tax",
+   "label": "Property tax",
+   "stage": "price",
+   "side": "both",
+   "gloss": "Annual levy based on assessed value",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 5
+  },
+  {
+   "id": "hoa",
+   "label": "HOA dues",
+   "stage": "price",
+   "side": "both",
+   "gloss": "Monthly dues for a planned community or building",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "special_assessment",
+   "label": "Special assessment",
+   "stage": "price",
+   "side": "both",
+   "gloss": "A one-time levy for a major repair the reserves can't cover",
+   "sources": [
+    "glink",
+    "jensen"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "ccrs",
+   "label": "CC&Rs",
+   "stage": "price",
+   "side": "both",
+   "gloss": "The rules that govern what you may do with the property",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "cma",
+   "label": "Comparative market analysis",
+   "stage": "price",
+   "side": "both",
+   "gloss": "Recent comparable sales; the agent's valuation tool",
+   "sources": [
+    "carver",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "appraisal",
+   "label": "Appraisal",
+   "stage": "price",
+   "side": "both",
+   "gloss": "A valuation opinion the lender relies on",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 4,
+   "degree": 3
+  },
+  {
+   "id": "low_appraisal",
+   "label": "Low appraisal",
+   "stage": "price",
+   "side": "both",
+   "gloss": "When the appraisal comes in under the contract price",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "market_type",
+   "label": "Buyer's, seller's, or balanced market",
+   "stage": "price",
+   "side": "both",
+   "gloss": "Which side has leverage right now",
+   "sources": [
+    "carver",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "list_price",
+   "label": "Setting the list price",
+   "stage": "price",
+   "side": "sell",
+   "gloss": "High, low, or at market — each is a different strategy",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 13
+  },
+  {
+   "id": "overpricing",
+   "label": "Overpricing",
+   "stage": "price",
+   "side": "sell",
+   "gloss": "The listing goes stale and you chase the market down",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "psych_price_barriers",
+   "label": "Psychological price barriers",
+   "stage": "price",
+   "side": "sell",
+   "gloss": "Round numbers and search-filter cutoffs that hide your listing",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "bidding_war",
+   "label": "Inciting a bidding war",
+   "stage": "price",
+   "side": "sell",
+   "gloss": "Pricing below market deliberately to draw competing offers",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "cost_to_sell",
+   "label": "Cost to sell",
+   "stage": "price",
+   "side": "sell",
+   "gloss": "Commission, concessions, repairs, and closing costs off the top",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "competing_inventory",
+   "label": "Competing inventory",
+   "stage": "price",
+   "side": "sell",
+   "gloss": "What else a buyer can see this weekend",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "appreciation",
+   "label": "Appreciation",
+   "stage": "price",
+   "side": "both",
+   "gloss": "Value gained from the market rather than from work",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "forced_appreciation",
+   "label": "Forced appreciation",
+   "stage": "price",
+   "side": "buy",
+   "gloss": "Trench's lever: adding value through work rather than waiting",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "equity",
+   "label": "Home equity",
+   "stage": "price",
+   "side": "both",
+   "gloss": "The share of the value that is actually yours",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 5
+  },
+  {
+   "id": "short_sale",
+   "label": "Short sale",
+   "stage": "price",
+   "side": "both",
+   "gloss": "Selling for less than the mortgage balance, with lender consent",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "rental_math",
+   "label": "Rental cash-flow math",
+   "stage": "price",
+   "side": "buy",
+   "gloss": "Whether the property covers itself as a rental",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "mls",
+   "label": "MLS & listing sheets",
+   "stage": "market",
+   "side": "both",
+   "gloss": "The shared inventory and how its language is coded",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 4
+  },
+  {
+   "id": "listing_alerts",
+   "label": "Listing alerts",
+   "stage": "market",
+   "side": "buy",
+   "gloss": "Automated notifications so you see new inventory first",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "listing_sites",
+   "label": "Listing portals",
+   "stage": "market",
+   "side": "buy",
+   "gloss": "Zillow, Redfin, Realtor.com and the rest",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "when_to_list",
+   "label": "When to list",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "Season, day of week, and local rhythm",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "listing_photos",
+   "label": "Listing photography",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "The photos are the showing for most buyers",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "online_exposure",
+   "label": "Online exposure",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "Getting the listing in front of the widest buyer pool",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "pocket_listing",
+   "label": "Pocket & presale listings",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "Marketing quietly before the MLS goes live",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "open_house",
+   "label": "Open houses",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "Whether they sell the house or just farm leads for the agent",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "showings",
+   "label": "Showings",
+   "stage": "market",
+   "side": "both",
+   "gloss": "Walk-throughs, second visits, keeping homes straight",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 10
+  },
+  {
+   "id": "showing_prep",
+   "label": "Preparing for showings",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "Lights, smells, pets, and leaving the house",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "showing_feedback",
+   "label": "Showing feedback",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "What the agents who came through actually said",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "showing_theft",
+   "label": "Theft during showings",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "Strangers in your house; secure medication and valuables",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "touring_tips",
+   "label": "What to look for touring",
+   "stage": "market",
+   "side": "buy",
+   "gloss": "Carver's walk-through: roof, driveway, walls, workmanship",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "big_ticket_systems",
+   "label": "Roof, furnace, water heater",
+   "stage": "market",
+   "side": "both",
+   "gloss": "The expensive systems with knowable remaining life",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "diy_workmanship",
+   "label": "Spotting bad DIY work",
+   "stage": "market",
+   "side": "buy",
+   "gloss": "Sloppy patching and mismatched paint as a signal",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "not_selling",
+   "label": "Why isn't it selling",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "Almost always price, condition, or a market that moved",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "buyer_incentives",
+   "label": "Financial incentives for buyers",
+   "stage": "market",
+   "side": "sell",
+   "gloss": "Rate buy-downs, credits, and covered closing costs",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "offer",
+   "label": "Offer to purchase",
+   "stage": "deal",
+   "side": "buy",
+   "gloss": "Price plus every other term you're proposing",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 6
+  },
+  {
+   "id": "contract",
+   "label": "Purchase contract",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "The binding agreement once accepted",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 5,
+   "degree": 4
+  },
+  {
+   "id": "earnest_money",
+   "label": "Earnest money",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "Good-faith deposit held by a third party",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 4,
+   "degree": 4
+  },
+  {
+   "id": "contingencies",
+   "label": "Contingencies",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "Conditions that let a buyer exit and keep the deposit",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 5,
+   "degree": 9
+  },
+  {
+   "id": "inspection_contingency",
+   "label": "Inspection contingency",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "The right to walk after seeing the report",
+   "sources": [
+    "jensen",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "financing_contingency",
+   "label": "Financing contingency",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "The right to walk if the loan falls through",
+   "sources": [
+    "jensen",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "appraisal_contingency",
+   "label": "Appraisal contingency",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "The right to renegotiate if value comes in low",
+   "sources": [
+    "jensen",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "home_sale_contingency",
+   "label": "Home sale contingency",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "Buyer must sell their current house first",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "title_contingency",
+   "label": "Title contingency",
+   "stage": "deal",
+   "side": "sell",
+   "gloss": "The right to object to what the title search turns up",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "waive_contingencies",
+   "label": "Waiving contingencies",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "Trading protection for competitiveness in a hot market",
+   "sources": [
+    "glink",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "negotiation",
+   "label": "Negotiation",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "The back-and-forth on price and terms",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 4,
+   "degree": 5
+  },
+  {
+   "id": "counteroffer",
+   "label": "Counteroffer",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "A response that replaces the prior offer",
+   "sources": [
+    "carver",
+    "glink",
+    "nolo"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "multiple_counteroffers",
+   "label": "Multiple counteroffers",
+   "stage": "deal",
+   "side": "sell",
+   "gloss": "Countering several buyers at once, and its risks",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "lowball",
+   "label": "Lowball offer",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "An offer far under asking; tactic or insult depending who you ask",
+   "sources": [
+    "carver",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 1
+  },
+  {
+   "id": "multiple_bids",
+   "label": "Multiple-bid situation",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "Competing buyers; where protections get traded away",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 4,
+   "degree": 2
+  },
+  {
+   "id": "competing_offers",
+   "label": "Choosing among competing offers",
+   "stage": "deal",
+   "side": "sell",
+   "gloss": "Highest price is not always the strongest offer",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "evaluate_buyer_strength",
+   "label": "Evaluating buyer strength",
+   "stage": "deal",
+   "side": "sell",
+   "gloss": "Financing type, deposit size, and who their agent is",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "buyer_letter",
+   "label": "Buyer's letter",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "The personal appeal, and the fair-housing risk it carries",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "concessions",
+   "label": "Seller concessions",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "Credits and cash back folded into the deal",
+   "sources": [
+    "carver",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "closing_cost_ask",
+   "label": "Asking the seller for closing costs",
+   "stage": "deal",
+   "side": "buy",
+   "gloss": "Carver: it never hurts to ask, except in a seller's market",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "deadlines",
+   "label": "Contract deadlines",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "The dates that decide whether you keep your deposit",
+   "sources": [
+    "carver",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "possession",
+   "label": "Possession",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "When the keys actually change hands",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "termination",
+   "label": "Terminating the contract",
+   "stage": "deal",
+   "side": "both",
+   "gloss": "Exiting cleanly, and when you may",
+   "sources": [
+    "glink",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "remorse",
+   "label": "Buyer's remorse",
+   "stage": "deal",
+   "side": "buy",
+   "gloss": "The predictable panic between contract and closing",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "care_under_contract",
+   "label": "Caring for the house under contract",
+   "stage": "deal",
+   "side": "sell",
+   "gloss": "You still own it, and still have to maintain it",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "inspection",
+   "label": "Home inspection",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "Professional assessment of the physical house",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 5,
+   "degree": 6
+  },
+  {
+   "id": "inspection_report",
+   "label": "The inspection report",
+   "stage": "diligence",
+   "side": "buy",
+   "gloss": "Reading it for deal-breakers rather than for a repair list",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "self_preinspection",
+   "label": "Self-directed pre-inspection",
+   "stage": "diligence",
+   "side": "buy",
+   "gloss": "Trench's screen: check the big items before paying for an inspector",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "seller_preinspection",
+   "label": "Seller pre-inspection",
+   "stage": "diligence",
+   "side": "sell",
+   "gloss": "Inspecting before listing so nothing surprises you later",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "specialist_inspections",
+   "label": "Specialist inspections",
+   "stage": "diligence",
+   "side": "buy",
+   "gloss": "Sewer, structural, roof — beyond the general inspector",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "toxics",
+   "label": "Radon, lead, mold, water",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "Environmental testing a general inspection may not cover",
+   "sources": [
+    "glink",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 1
+  },
+  {
+   "id": "lead_disclosure",
+   "label": "Federal lead paint disclosure",
+   "stage": "diligence",
+   "side": "sell",
+   "gloss": "Required for houses built before 1978",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "disclosure",
+   "label": "Seller disclosure",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "What the seller must reveal about the property's condition",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 4,
+   "degree": 8
+  },
+  {
+   "id": "disclosure_form",
+   "label": "State disclosure form",
+   "stage": "diligence",
+   "side": "sell",
+   "gloss": "The standardized questionnaire your state requires",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "disclosure_liability",
+   "label": "Liability for non-disclosure",
+   "stage": "diligence",
+   "side": "sell",
+   "gloss": "What it costs to stay quiet about a known defect",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "agent_disclosure_duty",
+   "label": "Agent's duty to disclose",
+   "stage": "diligence",
+   "side": "sell",
+   "gloss": "Your agent's obligations run past your own",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "sex_offender_laws",
+   "label": "Sex offender location laws",
+   "stage": "diligence",
+   "side": "sell",
+   "gloss": "State rules on what must be said and by whom",
+   "sources": [
+    "nolo"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "repair_requests",
+   "label": "Repair requests",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "Repairs, credits, price cuts, or walking away",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 4,
+   "degree": 5
+  },
+  {
+   "id": "misrepresentation",
+   "label": "Misrepresentation",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "Recourse when a condition was concealed or misstated",
+   "sources": [
+    "glink",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "home_warranty",
+   "label": "Home warranty",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "One-year coverage on systems, usually paid by the seller",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "permits",
+   "label": "Permits & unpermitted work",
+   "stage": "diligence",
+   "side": "sell",
+   "gloss": "Work done without permits surfaces at the worst moment",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "survey",
+   "label": "Survey",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "Where the boundaries actually are",
+   "sources": [
+    "jensen"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "easement",
+   "label": "Easement",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "Someone else's right to use part of your land",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "encroachment",
+   "label": "Encroachment",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "A structure that crosses onto a neighbor's property",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "encumbrance",
+   "label": "Encumbrance",
+   "stage": "diligence",
+   "side": "both",
+   "gloss": "Any claim that limits your ability to sell clean",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 3
+  },
+  {
+   "id": "preclosing",
+   "label": "Pre-closing walk-through",
+   "stage": "close",
+   "side": "buy",
+   "gloss": "Final check that nothing is damaged or missing",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 3
+  },
+  {
+   "id": "closing",
+   "label": "Closing",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Where money, documents, and title change hands",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 5,
+   "degree": 9
+  },
+  {
+   "id": "settlement",
+   "label": "Settlement vs. closing",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Carver separates signing day from the day it records and funds",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "closing_costs",
+   "label": "Closing costs",
+   "stage": "close",
+   "side": "both",
+   "gloss": "The pile of one-time charges due at the table",
+   "sources": [
+    "carver",
+    "glink",
+    "nolo",
+    "trench"
+   ],
+   "source_count": 4,
+   "degree": 6
+  },
+  {
+   "id": "escrow",
+   "label": "Escrow",
+   "stage": "close",
+   "side": "both",
+   "gloss": "A neutral third party holding money until conditions are met",
+   "sources": [
+    "carver",
+    "glink",
+    "nolo"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "title_company",
+   "label": "Title company",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Runs the search, issues insurance, and hosts the closing",
+   "sources": [
+    "carver",
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "title_search",
+   "label": "Title search",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Tracing the ownership record for defects",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 5
+  },
+  {
+   "id": "title_insurance",
+   "label": "Title insurance",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Coverage for title problems the search missed",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 2
+  },
+  {
+   "id": "title_commitment",
+   "label": "Title commitment",
+   "stage": "close",
+   "side": "both",
+   "gloss": "The promise to insure, plus the exceptions it won't cover",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "liens",
+   "label": "Liens & clouds on title",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Claims that must clear before title passes",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "deed",
+   "label": "Deed",
+   "stage": "close",
+   "side": "both",
+   "gloss": "The document that transfers ownership",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "deed_recording",
+   "label": "Recording",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Filing the transfer in the public record",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "source_count": 2,
+   "degree": 1
+  },
+  {
+   "id": "holding_title",
+   "label": "How you hold title",
+   "stage": "close",
+   "side": "buy",
+   "gloss": "Sole, joint tenancy, tenants in common, entirety",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "homeowners_ins",
+   "label": "Homeowners' insurance",
+   "stage": "close",
+   "side": "buy",
+   "gloss": "Hazard and liability coverage the lender requires",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 3
+  },
+  {
+   "id": "prorations",
+   "label": "Prorations",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Splitting taxes and dues between buyer and seller",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "wire_fraud",
+   "label": "Wire fraud",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Fake wiring instructions; call a known number to verify",
+   "sources": [
+    "carver",
+    "jensen",
+    "trench"
+   ],
+   "source_count": 3,
+   "degree": 1
+  },
+  {
+   "id": "utilities",
+   "label": "Utility transfer",
+   "stage": "close",
+   "side": "both",
+   "gloss": "Switch service before the seller shuts it off",
+   "sources": [
+    "carver"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "moving",
+   "label": "The move",
+   "stage": "after",
+   "side": "both",
+   "gloss": "Logistics of actually getting out and in",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ],
+   "source_count": 3,
+   "degree": 1
+  },
+  {
+   "id": "post_close_problems",
+   "label": "Problems after closing",
+   "stage": "after",
+   "side": "buy",
+   "gloss": "What to do about defects you find later",
+   "sources": [
+    "glink",
+    "trench"
+   ],
+   "source_count": 2,
+   "degree": 4
+  },
+  {
+   "id": "first_steps_owner",
+   "label": "First steps as an owner",
+   "stage": "after",
+   "side": "buy",
+   "gloss": "Locks, filters, shutoffs, and a maintenance rhythm",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "maintenance_reserve",
+   "label": "Maintenance reserve",
+   "stage": "after",
+   "side": "buy",
+   "gloss": "Money set aside for the repair you can't schedule",
+   "sources": [
+    "trench"
+   ],
+   "source_count": 1,
+   "degree": 2
+  },
+  {
+   "id": "tax_appeal",
+   "label": "Appealing your assessment",
+   "stage": "after",
+   "side": "buy",
+   "gloss": "Challenging the valuation to lower the tax bill",
+   "sources": [
+    "glink"
+   ],
+   "source_count": 1,
+   "degree": 1
+  },
+  {
+   "id": "capital_gains_exclusion",
+   "label": "Capital gains exclusion",
+   "stage": "after",
+   "side": "sell",
+   "gloss": "Excluding gain on a primary residence if you meet the tests",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "source_count": 2,
+   "degree": 2
+  },
+  {
+   "id": "next_house",
+   "label": "Knowing when to move on",
+   "stage": "after",
+   "side": "both",
+   "gloss": "Recognizing that this home has done its job",
+   "sources": [
+    "glink",
+    "jensen"
+   ],
+   "source_count": 2,
+   "degree": 2
+  }
+ ],
+ "edges": [
+  {
+   "from": "time_horizon",
+   "to": "rent_buy",
+   "verb": "drives",
+   "type": "determines",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "exit_strategy",
+   "to": "time_horizon",
+   "verb": "fixes",
+   "type": "determines",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "exit_strategy",
+   "to": "rental_math",
+   "verb": "selects",
+   "type": "determines",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "exit_strategy",
+   "to": "house_hacking",
+   "verb": "enables",
+   "type": "determines",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "home_as_investment",
+   "to": "rent_buy",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "base_verb": "reframes",
+   "base_type": "determines",
+   "claim": "Trench interrogates whether a primary residence is an investment at all; the consumer guides assume it is.",
+   "sides": {
+    "a": [
+     "trench"
+    ],
+    "b": [
+     "carver",
+     "glink"
+    ]
+   }
+  },
+  {
+   "from": "opportunity_cost",
+   "to": "home_as_investment",
+   "verb": "undercuts",
+   "type": "alternative",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "budget_vs_max",
+   "to": "affordability",
+   "verb": "constrains",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "budget_vs_max",
+   "to": "house_poor",
+   "verb": "prevents",
+   "type": "protects",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "credit_posture",
+   "to": "credit_score",
+   "verb": "becomes",
+   "type": "is-a",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "credit_posture",
+   "to": "predatory",
+   "verb": "is exploited by",
+   "type": "alternative",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "co_buying",
+   "to": "holding_title",
+   "verb": "forces a choice about",
+   "type": "determines",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "why_sell",
+   "to": "list_price",
+   "verb": "sets urgency behind",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "want_vs_need",
+   "to": "why_sell",
+   "verb": "sharpens",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "sale_date_target",
+   "to": "when_to_list",
+   "verb": "works backward to",
+   "type": "determines",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "two_mortgages",
+   "to": "home_sale_contingency",
+   "verb": "is what forces",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "rent_instead",
+   "to": "not_selling",
+   "verb": "answers",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "selling_as_landlord",
+   "to": "showings",
+   "verb": "complicates",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "wish_list",
+   "to": "showings",
+   "verb": "is tested by",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "showings",
+   "to": "wish_list",
+   "verb": "revises",
+   "type": "determines",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "location",
+   "to": "property_tax",
+   "verb": "sets",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "location",
+   "to": "appreciation",
+   "verb": "drives",
+   "type": "determines",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "neighborhood_recon",
+   "to": "location",
+   "verb": "tests",
+   "type": "protects",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "home_types",
+   "to": "condo",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "home_types",
+   "to": "coop",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "home_types",
+   "to": "townhouse",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "condo",
+   "to": "hoa",
+   "verb": "carries",
+   "type": "cost-of",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "condo",
+   "to": "special_assessment",
+   "verb": "exposes you to",
+   "type": "cost-of",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "condo",
+   "to": "ccrs",
+   "verb": "is governed by",
+   "type": "documents",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "renovation",
+   "to": "forced_appreciation",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "carver",
+    "trench"
+   ],
+   "base_verb": "is how you get",
+   "base_type": "determines",
+   "claim": "Carver warns off fixer-uppers without DIY skill; Trench treats renovation as the main lever for building equity.",
+   "sides": {
+    "a": [
+     "carver"
+    ],
+    "b": [
+     "trench"
+    ]
+   }
+  },
+  {
+   "from": "new_construction",
+   "to": "home_types",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "new_construction",
+   "to": "home_warranty",
+   "verb": "comes with",
+   "type": "protects",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "new_construction",
+   "to": "permits",
+   "verb": "should be papered by",
+   "type": "documents",
+   "sources": [
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "house_hacking",
+   "to": "rental_math",
+   "verb": "depends on",
+   "type": "determines",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "house_hacking",
+   "to": "fha",
+   "verb": "is financed by",
+   "type": "gates",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "presale_repairs",
+   "to": "list_price",
+   "verb": "supports",
+   "type": "determines",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "fix_or_not",
+   "to": "presale_repairs",
+   "verb": "triages",
+   "type": "determines",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "as_is",
+   "to": "presale_repairs",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "base_verb": "skips",
+   "base_type": "alternative",
+   "claim": "Sell as-is and price for it, or fix first and hold the price? The two seller books weigh this differently by market.",
+   "sides": {
+    "a": [
+     "jensen"
+    ],
+    "b": [
+     "nolo"
+    ]
+   }
+  },
+  {
+   "from": "as_is",
+   "to": "list_price",
+   "verb": "discounts",
+   "type": "cost-of",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "remodel_roi",
+   "to": "fix_or_not",
+   "verb": "informs",
+   "type": "determines",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "declutter",
+   "to": "staging",
+   "verb": "precedes",
+   "type": "gates",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "staging",
+   "to": "listing_photos",
+   "verb": "is done for",
+   "type": "determines",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "curb_appeal",
+   "to": "showings",
+   "verb": "frames",
+   "type": "determines",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "best_features",
+   "to": "list_price",
+   "verb": "justifies",
+   "type": "determines",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "seller_preinspection",
+   "to": "presale_repairs",
+   "verb": "reveals",
+   "type": "determines",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "agency",
+   "to": "buyers_broker",
+   "verb": "splits into",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "agency",
+   "to": "sellers_broker",
+   "verb": "splits into",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "agency",
+   "to": "dual_agency",
+   "verb": "splits into",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "buyers_broker",
+   "to": "fiduciary",
+   "verb": "owes you",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "sellers_broker",
+   "to": "fiduciary",
+   "verb": "owes the seller",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "dual_agency",
+   "to": "fiduciary",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "carver",
+    "glink"
+   ],
+   "base_verb": "dilutes",
+   "base_type": "alternative",
+   "claim": "Carver treats dual agency as a conflict of interest to refuse; Glink presents it as a common arrangement to understand.",
+   "sides": {
+    "a": [
+     "carver"
+    ],
+    "b": [
+     "glink"
+    ]
+   }
+  },
+  {
+   "from": "commission",
+   "to": "who_pays_commission",
+   "verb": "raises",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "who_pays_commission",
+   "to": "cost_to_sell",
+   "verb": "lands in",
+   "type": "cost-of",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "who_pays_commission",
+   "to": "list_price",
+   "verb": "is priced into",
+   "type": "cost-of",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "agent_interview",
+   "to": "agency",
+   "verb": "selects",
+   "type": "gates",
+   "sources": [
+    "jensen",
+    "nolo",
+    "trench"
+   ]
+  },
+  {
+   "from": "exclusive_agreement",
+   "to": "buyers_broker",
+   "verb": "binds you to",
+   "type": "gates",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "listing_contract",
+   "to": "sellers_broker",
+   "verb": "binds you to",
+   "type": "gates",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "flat_fee_broker",
+   "to": "commission",
+   "verb": "reduces",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "fsbo",
+   "to": "commission",
+   "verb": "removes one side of",
+   "type": "alternative",
+   "sources": [
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "fsbo",
+   "to": "attorney",
+   "verb": "raises the need for",
+   "type": "gates",
+   "sources": [
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "fsbo",
+   "to": "mls",
+   "verb": "loses access to",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "fair_housing",
+   "to": "buyer_letter",
+   "verb": "is the risk in",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "tax_expert",
+   "to": "capital_gains_exclusion",
+   "verb": "plans for",
+   "type": "documents",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "attorney",
+   "to": "contract",
+   "verb": "reviews",
+   "type": "protects",
+   "sources": [
+    "glink",
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "credit_score",
+   "to": "interest_rate",
+   "verb": "prices",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "credit_score",
+   "to": "underwriting",
+   "verb": "gates",
+   "type": "gates",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "credit_utilization",
+   "to": "credit_score",
+   "verb": "lifts",
+   "type": "determines",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "lender_shopping",
+   "to": "interest_rate",
+   "verb": "lowers",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "lender_shopping",
+   "to": "lender",
+   "verb": "compares",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "mortgage_broker",
+   "to": "lender",
+   "verb": "shops to",
+   "type": "alternative",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "fixed_rate",
+   "to": "mortgage",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "arm",
+   "to": "mortgage",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "fha",
+   "to": "mortgage",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "va",
+   "to": "mortgage",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "usda_loan",
+   "to": "mortgage",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "conventional_loan",
+   "to": "mortgage",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "interest_only",
+   "to": "mortgage",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "arm",
+   "to": "interest_rate",
+   "verb": "exposes you to",
+   "type": "alternative",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "fixed_rate",
+   "to": "interest_rate",
+   "verb": "locks",
+   "type": "protects",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "amortization",
+   "to": "mortgage",
+   "verb": "governs",
+   "type": "determines",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "piti",
+   "to": "ownership_costs",
+   "verb": "is the real",
+   "type": "cost-of",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "down_payment",
+   "to": "ltv",
+   "verb": "sets",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "appraisal",
+   "to": "ltv",
+   "verb": "supplies the value in",
+   "type": "determines",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "ltv",
+   "to": "pmi",
+   "verb": "triggers",
+   "type": "gates",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "twenty_percent_myth",
+   "to": "pmi",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ],
+   "base_verb": "is a fight about",
+   "base_type": "alternative",
+   "claim": "Put 20% down to avoid PMI, or stay light and accept PMI to keep cash and buy sooner?",
+   "sides": {
+    "a": [
+     "glink"
+    ],
+    "b": [
+     "carver",
+     "trench"
+    ]
+   }
+  },
+  {
+   "from": "twenty_percent_myth",
+   "to": "down_payment",
+   "verb": "governs",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "down_payment",
+   "to": "pmi",
+   "verb": "can eliminate",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "pmi",
+   "to": "ownership_costs",
+   "verb": "adds to",
+   "type": "cost-of",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "fha",
+   "to": "pmi",
+   "verb": "substitutes its own MI for",
+   "type": "alternative",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "fha",
+   "to": "down_payment",
+   "verb": "lowers to 3.5%",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "conventional_loan",
+   "to": "down_payment",
+   "verb": "lowers to 5%",
+   "type": "determines",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "va",
+   "to": "down_payment",
+   "verb": "can eliminate",
+   "type": "protects",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "down_payment_assistance",
+   "to": "down_payment",
+   "verb": "funds",
+   "type": "cost-of",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "retirement_funds",
+   "to": "down_payment",
+   "verb": "funds",
+   "type": "cost-of",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "gift_letter",
+   "to": "down_payment",
+   "verb": "documents",
+   "type": "documents",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "points",
+   "to": "interest_rate",
+   "verb": "buys down",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "points",
+   "to": "closing_costs",
+   "verb": "adds to",
+   "type": "cost-of",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "lender_fees",
+   "to": "junk_fees",
+   "verb": "hide",
+   "type": "alternative",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "lender_fees",
+   "to": "apr",
+   "verb": "feed into",
+   "type": "determines",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "interest_rate",
+   "to": "apr",
+   "verb": "feeds into",
+   "type": "determines",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "til",
+   "to": "apr",
+   "verb": "requires disclosure of",
+   "type": "documents",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "respa_trid",
+   "to": "closing_disclosure",
+   "verb": "mandates",
+   "type": "documents",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "gfe",
+   "to": "closing_costs",
+   "verb": "estimated",
+   "type": "documents",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "respa_trid",
+   "to": "gfe",
+   "verb": "superseded",
+   "type": "alternative",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "closing_disclosure",
+   "to": "closing_costs",
+   "verb": "itemizes",
+   "type": "documents",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "application",
+   "to": "documentation",
+   "verb": "requires",
+   "type": "gates",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "application",
+   "to": "underwriting",
+   "verb": "goes to",
+   "type": "gates",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "underwriting",
+   "to": "rejection",
+   "verb": "can end in",
+   "type": "alternative",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "rejection",
+   "to": "closing",
+   "verb": "blocks",
+   "type": "gates",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "preapproval",
+   "to": "preapproval_letter",
+   "verb": "produces",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "preapproval_letter",
+   "to": "offer",
+   "verb": "strengthens",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "nolo"
+   ]
+  },
+  {
+   "from": "preapproval_letter",
+   "to": "evaluate_buyer_strength",
+   "verb": "is read in",
+   "type": "documents",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "appraisal",
+   "to": "mortgage",
+   "verb": "gates",
+   "type": "gates",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "tax_escrow",
+   "to": "property_tax",
+   "verb": "pays",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "tax_escrow",
+   "to": "homeowners_ins",
+   "verb": "pays",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "avoid_big_purchases",
+   "to": "credit_score",
+   "verb": "protects",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "avoid_big_purchases",
+   "to": "closing",
+   "verb": "protects",
+   "type": "protects",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "job_change",
+   "to": "underwriting",
+   "verb": "can unwind",
+   "type": "alternative",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "seller_financing",
+   "to": "mortgage",
+   "verb": "substitutes for",
+   "type": "alternative",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "predatory",
+   "to": "junk_fees",
+   "verb": "relies on",
+   "type": "alternative",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "heloc",
+   "to": "equity",
+   "verb": "borrows against",
+   "type": "cost-of",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "ownership_costs",
+   "to": "property_tax",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "ownership_costs",
+   "to": "hoa",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "ownership_costs",
+   "to": "homeowners_ins",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "ownership_costs",
+   "to": "maintenance_reserve",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "ownership_costs",
+   "to": "affordability",
+   "verb": "erodes",
+   "type": "cost-of",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "affordability",
+   "to": "offer",
+   "verb": "caps",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "cma",
+   "to": "list_price",
+   "verb": "sets",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "cma",
+   "to": "offer",
+   "verb": "anchors",
+   "type": "determines",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "cma",
+   "to": "appraisal",
+   "verb": "approximates",
+   "type": "is-a",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "market_type",
+   "to": "negotiation",
+   "verb": "decides leverage in",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "market_type",
+   "to": "bidding_war",
+   "verb": "makes possible",
+   "type": "gates",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "market_type",
+   "to": "closing_cost_ask",
+   "verb": "governs",
+   "type": "determines",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "competing_inventory",
+   "to": "list_price",
+   "verb": "constrains",
+   "type": "determines",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "list_price",
+   "to": "overpricing",
+   "verb": "risks",
+   "type": "alternative",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "overpricing",
+   "to": "not_selling",
+   "verb": "causes",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "psych_price_barriers",
+   "to": "list_price",
+   "verb": "shapes",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "bidding_war",
+   "to": "multiple_bids",
+   "verb": "manufactures",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "low_appraisal",
+   "to": "appraisal_contingency",
+   "verb": "activates",
+   "type": "gates",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "low_appraisal",
+   "to": "negotiation",
+   "verb": "reopens",
+   "type": "determines",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "cost_to_sell",
+   "to": "commission",
+   "verb": "is mostly",
+   "type": "cost-of",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "forced_appreciation",
+   "to": "equity",
+   "verb": "builds",
+   "type": "determines",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "appreciation",
+   "to": "equity",
+   "verb": "builds",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "equity",
+   "to": "pmi",
+   "verb": "cancels",
+   "type": "protects",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "short_sale",
+   "to": "equity",
+   "verb": "means negative",
+   "type": "is-a",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "rental_math",
+   "to": "home_as_investment",
+   "verb": "tests",
+   "type": "determines",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "mls",
+   "to": "showings",
+   "verb": "supplies",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "listing_alerts",
+   "to": "mls",
+   "verb": "monitors",
+   "type": "documents",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "listing_sites",
+   "to": "mls",
+   "verb": "mirrors",
+   "type": "is-a",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "when_to_list",
+   "to": "list_price",
+   "verb": "affects",
+   "type": "determines",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "listing_photos",
+   "to": "online_exposure",
+   "verb": "drives",
+   "type": "determines",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "online_exposure",
+   "to": "showings",
+   "verb": "generates",
+   "type": "determines",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "pocket_listing",
+   "to": "online_exposure",
+   "verb": "forgoes",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "open_house",
+   "to": "showings",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "showing_prep",
+   "to": "showings",
+   "verb": "precedes",
+   "type": "gates",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "showings",
+   "to": "showing_feedback",
+   "verb": "produces",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "showing_feedback",
+   "to": "list_price",
+   "verb": "should correct",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "showing_theft",
+   "to": "showings",
+   "verb": "is a risk of",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "touring_tips",
+   "to": "big_ticket_systems",
+   "verb": "checks",
+   "type": "protects",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "touring_tips",
+   "to": "diy_workmanship",
+   "verb": "spots",
+   "type": "protects",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "big_ticket_systems",
+   "to": "repair_requests",
+   "verb": "becomes",
+   "type": "determines",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "not_selling",
+   "to": "list_price",
+   "verb": "points back to",
+   "type": "determines",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "buyer_incentives",
+   "to": "closing_costs",
+   "verb": "offsets",
+   "type": "cost-of",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "offer",
+   "to": "contract",
+   "verb": "becomes",
+   "type": "is-a",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "offer",
+   "to": "earnest_money",
+   "verb": "is backed by",
+   "type": "gates",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "offer",
+   "to": "contingencies",
+   "verb": "carries",
+   "type": "includes",
+   "sources": [
+    "glink",
+    "nolo",
+    "trench"
+   ]
+  },
+  {
+   "from": "contingencies",
+   "to": "inspection_contingency",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "jensen",
+    "nolo",
+    "trench"
+   ]
+  },
+  {
+   "from": "contingencies",
+   "to": "financing_contingency",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "jensen",
+    "nolo",
+    "trench"
+   ]
+  },
+  {
+   "from": "contingencies",
+   "to": "appraisal_contingency",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "jensen",
+    "nolo",
+    "trench"
+   ]
+  },
+  {
+   "from": "contingencies",
+   "to": "home_sale_contingency",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "contingencies",
+   "to": "title_contingency",
+   "verb": "includes",
+   "type": "includes",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "contingencies",
+   "to": "earnest_money",
+   "verb": "protects",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "deadlines",
+   "to": "earnest_money",
+   "verb": "can forfeit",
+   "type": "gates",
+   "sources": [
+    "carver",
+    "jensen"
+   ]
+  },
+  {
+   "from": "waive_contingencies",
+   "to": "contingencies",
+   "verb": "strips",
+   "type": "alternative",
+   "sources": [
+    "glink",
+    "jensen",
+    "trench"
+   ]
+  },
+  {
+   "from": "multiple_bids",
+   "to": "waive_contingencies",
+   "verb": "pressures",
+   "type": "determines",
+   "sources": [
+    "glink",
+    "jensen",
+    "trench"
+   ]
+  },
+  {
+   "from": "negotiation",
+   "to": "counteroffer",
+   "verb": "produces",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "multiple_counteroffers",
+   "to": "counteroffer",
+   "verb": "multiplies",
+   "type": "is-a",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "lowball",
+   "to": "negotiation",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "carver",
+    "jensen",
+    "trench"
+   ],
+   "base_verb": "opens or poisons",
+   "base_type": "alternative",
+   "claim": "Carver says a lowball offer kills deals and angers sellers; Trench treats aggressive offers as normal buyer strategy.",
+   "sides": {
+    "a": [
+     "carver",
+     "jensen"
+    ],
+    "b": [
+     "trench"
+    ]
+   }
+  },
+  {
+   "from": "competing_offers",
+   "to": "evaluate_buyer_strength",
+   "verb": "turns on",
+   "type": "determines",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "evaluate_buyer_strength",
+   "to": "financing_contingency",
+   "verb": "weighs",
+   "type": "determines",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "buyer_letter",
+   "to": "competing_offers",
+   "verb": "tries to sway",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "concessions",
+   "to": "closing_costs",
+   "verb": "covers",
+   "type": "cost-of",
+   "sources": [
+    "carver",
+    "nolo"
+   ]
+  },
+  {
+   "from": "closing_cost_ask",
+   "to": "concessions",
+   "verb": "asks for",
+   "type": "determines",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "financing_contingency",
+   "to": "mortgage",
+   "verb": "is contingent on",
+   "type": "gates",
+   "sources": [
+    "nolo",
+    "trench"
+   ]
+  },
+  {
+   "from": "contract",
+   "to": "possession",
+   "verb": "sets",
+   "type": "determines",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "contract",
+   "to": "deadlines",
+   "verb": "imposes",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "jensen",
+    "trench"
+   ]
+  },
+  {
+   "from": "termination",
+   "to": "contingencies",
+   "verb": "invokes",
+   "type": "gates",
+   "sources": [
+    "glink",
+    "nolo"
+   ]
+  },
+  {
+   "from": "remorse",
+   "to": "termination",
+   "verb": "tempts you toward",
+   "type": "alternative",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "care_under_contract",
+   "to": "preclosing",
+   "verb": "is verified at",
+   "type": "gates",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "disclosure",
+   "to": "inspection",
+   "verb": "precedes",
+   "type": "gates",
+   "sources": [
+    "carver",
+    "glink",
+    "nolo"
+   ]
+  },
+  {
+   "from": "disclosure_form",
+   "to": "disclosure",
+   "verb": "standardizes",
+   "type": "is-a",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "disclosure_liability",
+   "to": "disclosure",
+   "verb": "enforces",
+   "type": "protects",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "lead_disclosure",
+   "to": "disclosure",
+   "verb": "is required within",
+   "type": "includes",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "sex_offender_laws",
+   "to": "disclosure",
+   "verb": "touches",
+   "type": "includes",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "agent_disclosure_duty",
+   "to": "disclosure",
+   "verb": "extends",
+   "type": "protects",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "permits",
+   "to": "disclosure",
+   "verb": "surfaces in",
+   "type": "documents",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "inspection",
+   "to": "inspection_report",
+   "verb": "produces",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "trench"
+   ]
+  },
+  {
+   "from": "inspection_report",
+   "to": "repair_requests",
+   "verb": "opens",
+   "type": "determines",
+   "sources": [
+    "carver",
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "self_preinspection",
+   "to": "inspection",
+   "verb": "screens before",
+   "type": "protects",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "seller_preinspection",
+   "to": "inspection",
+   "verb": "pre-empts",
+   "type": "protects",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "inspection",
+   "to": "specialist_inspections",
+   "verb": "may escalate to",
+   "type": "determines",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "inspection",
+   "to": "toxics",
+   "verb": "may not cover",
+   "type": "alternative",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "repair_requests",
+   "to": "negotiation",
+   "verb": "reopens",
+   "type": "determines",
+   "sources": [
+    "glink",
+    "jensen",
+    "trench"
+   ]
+  },
+  {
+   "from": "inspection_contingency",
+   "to": "repair_requests",
+   "verb": "backs",
+   "type": "protects",
+   "sources": [
+    "jensen",
+    "trench"
+   ]
+  },
+  {
+   "from": "misrepresentation",
+   "to": "disclosure",
+   "verb": "is a breach of",
+   "type": "alternative",
+   "sources": [
+    "glink",
+    "nolo"
+   ]
+  },
+  {
+   "from": "home_warranty",
+   "to": "post_close_problems",
+   "verb": "covers some",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "survey",
+   "to": "encroachment",
+   "verb": "reveals",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "jensen"
+   ]
+  },
+  {
+   "from": "easement",
+   "to": "encumbrance",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "encroachment",
+   "to": "encumbrance",
+   "verb": "is a kind of",
+   "type": "is-a",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "encumbrance",
+   "to": "title_search",
+   "verb": "is found by",
+   "type": "protects",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "preclosing",
+   "to": "possession",
+   "verb": "verifies",
+   "type": "protects",
+   "sources": [
+    "glink",
+    "trench"
+   ]
+  },
+  {
+   "from": "preclosing",
+   "to": "repair_requests",
+   "verb": "confirms",
+   "type": "protects",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "escrow",
+   "to": "earnest_money",
+   "verb": "holds",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "title_company",
+   "to": "title_search",
+   "verb": "runs",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "nolo"
+   ]
+  },
+  {
+   "from": "title_company",
+   "to": "escrow",
+   "verb": "administers",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "nolo"
+   ]
+  },
+  {
+   "from": "title_company",
+   "to": "closing",
+   "verb": "hosts",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "jensen"
+   ]
+  },
+  {
+   "from": "title_search",
+   "to": "liens",
+   "verb": "uncovers",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "title_search",
+   "to": "title_commitment",
+   "verb": "produces",
+   "type": "documents",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "title_commitment",
+   "to": "title_insurance",
+   "verb": "promises",
+   "type": "gates",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "title_insurance",
+   "to": "liens",
+   "verb": "protects against",
+   "type": "protects",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "liens",
+   "to": "closing",
+   "verb": "can stop",
+   "type": "gates",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "title_contingency",
+   "to": "title_search",
+   "verb": "depends on",
+   "type": "gates",
+   "sources": [
+    "nolo"
+   ]
+  },
+  {
+   "from": "closing_costs",
+   "to": "closing",
+   "verb": "are due at",
+   "type": "cost-of",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "settlement",
+   "to": "closing",
+   "verb": "precedes",
+   "type": "gates",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "closing",
+   "to": "deed",
+   "verb": "transfers",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "jensen"
+   ]
+  },
+  {
+   "from": "deed",
+   "to": "deed_recording",
+   "verb": "is completed by",
+   "type": "documents",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "holding_title",
+   "to": "deed",
+   "verb": "is recorded on",
+   "type": "documents",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "homeowners_ins",
+   "to": "mortgage",
+   "verb": "is required by",
+   "type": "gates",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "prorations",
+   "to": "property_tax",
+   "verb": "splits",
+   "type": "determines",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "prorations",
+   "to": "hoa",
+   "verb": "splits",
+   "type": "determines",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "wire_fraud",
+   "to": "closing",
+   "verb": "threatens",
+   "type": "alternative",
+   "sources": [
+    "carver",
+    "jensen",
+    "trench"
+   ]
+  },
+  {
+   "from": "utilities",
+   "to": "possession",
+   "verb": "should precede",
+   "type": "gates",
+   "sources": [
+    "carver"
+   ]
+  },
+  {
+   "from": "closing",
+   "to": "moving",
+   "verb": "is followed by",
+   "type": "includes",
+   "sources": [
+    "carver",
+    "glink"
+   ]
+  },
+  {
+   "from": "first_steps_owner",
+   "to": "post_close_problems",
+   "verb": "heads off",
+   "type": "protects",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "maintenance_reserve",
+   "to": "post_close_problems",
+   "verb": "funds",
+   "type": "cost-of",
+   "sources": [
+    "trench"
+   ]
+  },
+  {
+   "from": "post_close_problems",
+   "to": "misrepresentation",
+   "verb": "may become",
+   "type": "alternative",
+   "sources": [
+    "glink",
+    "nolo"
+   ]
+  },
+  {
+   "from": "tax_appeal",
+   "to": "property_tax",
+   "verb": "lowers",
+   "type": "determines",
+   "sources": [
+    "glink"
+   ]
+  },
+  {
+   "from": "capital_gains_exclusion",
+   "to": "cost_to_sell",
+   "verb": "reduces",
+   "type": "protects",
+   "sources": [
+    "jensen",
+    "nolo"
+   ]
+  },
+  {
+   "from": "next_house",
+   "to": "time_horizon",
+   "verb": "closes the loop on",
+   "type": "determines",
+   "sources": [
+    "glink",
+    "jensen"
+   ]
+  },
+  {
+   "from": "next_house",
+   "to": "two_mortgages",
+   "verb": "risks",
+   "type": "alternative",
+   "sources": [
+    "jensen"
+   ]
+  },
+  {
+   "from": "who_pays_commission",
+   "to": "buyers_broker",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "carver",
+    "glink",
+    "jensen",
+    "nolo"
+   ],
+   "claim": "Buyer books call the buyer's agent free because the seller pays; seller books show the commission coming off the sale price the buyer funded.",
+   "sides": {
+    "a": [
+     "carver",
+     "glink"
+    ],
+    "b": [
+     "jensen",
+     "nolo"
+    ]
+   }
+  },
+  {
+   "from": "seller_preinspection",
+   "to": "disclosure_liability",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "claim": "Pre-inspecting finds problems you must then disclose — protection and exposure at once.",
+   "sides": {
+    "a": [
+     "nolo"
+    ],
+    "b": [
+     "jensen"
+    ]
+   }
+  },
+  {
+   "from": "waive_contingencies",
+   "to": "inspection_contingency",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "glink",
+    "jensen",
+    "trench"
+   ],
+   "claim": "Buyer books call waiving inspection reckless; seller books describe engineering exactly that outcome.",
+   "sides": {
+    "a": [
+     "glink",
+     "trench"
+    ],
+    "b": [
+     "jensen"
+    ]
+   }
+  },
+  {
+   "from": "bidding_war",
+   "to": "list_price",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "jensen",
+    "nolo"
+   ],
+   "claim": "Deliberately underpricing to start a bidding war, versus pricing at value and refusing to gamble.",
+   "sides": {
+    "a": [
+     "jensen"
+    ],
+    "b": [
+     "nolo"
+    ]
+   }
+  },
+  {
+   "from": "buyer_letter",
+   "to": "fair_housing",
+   "verb": "is disputed against",
+   "type": "disputed",
+   "sources": [
+    "jensen"
+   ],
+   "claim": "The personal letter that wins the deal is also the one that can expose both sides to a fair-housing claim.",
+   "sides": {
+    "a": [
+     "jensen"
+    ],
+    "b": [
+     "jensen"
+    ]
+   }
+  }
+ ]
+}
